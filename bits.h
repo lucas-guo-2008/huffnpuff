@@ -1,5 +1,6 @@
 #pragma once
 
+#include <stdexcept>
 #include <vector>
 #include <cstdint>
 
@@ -35,6 +36,9 @@ struct BitReader {
     BitReader(std::vector<uint8_t> b) : bytes(b) {}
 
     uint8_t read_bit() {
+        if (current_byte >= static_cast<int>(bytes.size())) {
+            throw std::runtime_error("index of current byte being read exceeds input size");
+        }
         uint8_t curr = bytes[current_byte];
         uint8_t res = 0b00000001 & (curr >> n);
         n++;
