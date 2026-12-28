@@ -7,7 +7,7 @@
 
 struct Item {
     uint64_t count;
-    int node;
+    int index;
 };
 
 struct Heap {

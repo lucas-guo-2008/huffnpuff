@@ -4,4 +4,6 @@ test_bits
 test_bits.dSYM
 test_heap
 test_heap.dSYM
+test_tree
+test_tree.dSYM
 .DS_Store
