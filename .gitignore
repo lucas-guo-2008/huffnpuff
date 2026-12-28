@@ -2,4 +2,6 @@ huff
 huff.dSYM
 test_bits
 test_bits.dSYM
+test_heap
+test_heap.dSYM
 .DS_Store
