@@ -6,4 +6,6 @@ test_heap
 test_heap.dSYM
 test_tree
 test_tree.dSYM
+test_codes
+test_codes.dSYM
 .DS_Store
