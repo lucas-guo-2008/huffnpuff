@@ -1,3 +1,4 @@
+*.huff
 huff
 huff.dSYM
 test_bits
@@ -8,4 +9,6 @@ test_tree
 test_tree.dSYM
 test_codes
 test_codes.dSYM
+test_compress
+test_compress.dSYM
 .DS_Store
